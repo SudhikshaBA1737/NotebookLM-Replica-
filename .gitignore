@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+storage/chroma_db/
+storage/uploads/
+storage/notes/
+screenshots/
